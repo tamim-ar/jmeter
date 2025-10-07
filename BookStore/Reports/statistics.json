@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 166,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 677.2409638554213,
+    "medianResTime" : 661.0,
+    "minResTime" : 638.0,
+    "maxResTime" : 1706.0,
+    "pct1ResTime" : 691.5,
+    "pct2ResTime" : 718.95,
+    "pct3ResTime" : 1337.5000000000068,
+    "throughput" : 2.761879409024358,
+    "receivedKBytesPerSec" : 12.843818111107414,
+    "sentKBytesPerSec" : 0.3506292218487954
+  },
+  "Book List" : {
+    "transaction" : "Book List",
+    "sampleCount" : 166,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 677.2409638554213,
+    "medianResTime" : 661.0,
+    "minResTime" : 638.0,
+    "maxResTime" : 1706.0,
+    "pct1ResTime" : 691.5,
+    "pct2ResTime" : 718.95,
+    "pct3ResTime" : 1337.5000000000068,
+    "throughput" : 2.761879409024358,
+    "receivedKBytesPerSec" : 12.843818111107414,
+    "sentKBytesPerSec" : 0.3506292218487954
+  }
+}

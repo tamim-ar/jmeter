@@ -1,0 +1,6 @@
+name,email,password,phone_number,nid,role
+Tamim Ahasan,tamim@example.com,12345678,01712567890,1998456723,Customer
+Rahim Uddin,rahim.uddin@example.com,pass1234,01845678901,2001459876,Agent
+Karima Akter,karima.akter@example.com,karima321,01933567892,1989543210,Customer
+Shafiq Rahman,shafiq.rahman@example.com,shafiq2025,01678543219,2012654789,Agent
+Nusrat Jahan,nusrat.jahan@example.com,nusrat987,01589673452,2000567843,Merchant
